@@ -2,728 +2,667 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Abrar Ahmed Khan | Digital Marketing & Web Developer</title>
-
-    <meta name="description" content="Abrar Ahmed Khan - Freelance Digital Marketer and Web Developer. SEO, Social Media Marketing, PPC, Google Analytics, Meta Ads and Web Development.">
-
-    <meta name="keywords" content="Abrar Ahmed Khan, Digital Marketing, SEO, SMM, PPC, Meta Ads, Google Analytics, Web Development">
-
-    <meta name="author" content="Abrar Ahmed Khan">
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #080d1b;
-            color: #fff;
-            line-height: 1.6;
-        }
-
-        :root {
-            --purple: #8b5cf6;
-            --blue: #38bdf8;
-            --dark: #080d1b;
-            --card: #111a30;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        .container {
-            width: 90%;
-            max-width: 1150px;
-            margin: auto;
-        }
-
-        /* NAVBAR */
-
-        header {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(8,13,27,0.95);
-            border-bottom: 1px solid #202b43;
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 0;
-        }
-
-        .logo {
-            font-size: 23px;
-            font-weight: bold;
-            color: var(--blue);
-        }
-
-        .logo span {
-            color: var(--purple);
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 25px;
-            list-style: none;
-        }
-
-        .nav-links a:hover {
-            color: var(--blue);
-        }
-
-        .menu-btn {
-            display: none;
-            font-size: 27px;
-            cursor: pointer;
-        }
-
-        /* HERO */
-
-        .hero {
-            min-height: 90vh;
-            display: flex;
-            align-items: center;
-            background:
-            radial-gradient(circle at 80% 30%, #32205c 0, transparent 35%);
-        }
-
-        .hero-content {
-            max-width: 750px;
-            padding: 80px 0;
-        }
-
-        .tag {
-            display: inline-block;
-            padding: 8px 17px;
-            border: 1px solid var(--purple);
-            border-radius: 30px;
-            color: #c4b5fd;
-            margin-bottom: 20px;
-        }
-
-        .hero h1 {
-            font-size: clamp(38px, 6vw, 68px);
-            line-height: 1.15;
-            margin-bottom: 20px;
-        }
-
-        .hero h1 span {
-            background: linear-gradient(90deg, #8b5cf6, #38bdf8);
-            -webkit-background-clip: text;
-            color: transparent;
-        }
-
-        .hero p {
-            color: #aab5cc;
-            font-size: 18px;
-            max-width: 650px;
-            margin-bottom: 30px;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 13px 25px;
-            background: linear-gradient(90deg, #8b5cf6, #2563eb);
-            border-radius: 8px;
-            font-weight: bold;
-            margin-right: 12px;
-            transition: .3s;
-        }
-
-        .btn:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 8px 25px #8b5cf655;
-        }
-
-        .btn-outline {
-            border: 1px solid var(--blue);
-            background: transparent;
-        }
-
-        /* SECTION */
-
-        section {
-            padding: 85px 0;
-        }
-
-        .section-title {
-            text-align: center;
-            font-size: 36px;
-            margin-bottom: 15px;
-        }
-
-        .section-title span {
-            color: var(--blue);
-        }
-
-        .section-desc {
-            text-align: center;
-            color: #9caac2;
-            max-width: 650px;
-            margin: 0 auto 45px;
-        }
-
-        /* ABOUT */
-
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 45px;
-            align-items: center;
-        }
-
-        .about-box {
-            background: var(--card);
-            padding: 30px;
-            border-radius: 15px;
-            border: 1px solid #25324c;
-        }
-
-        .about-box h3 {
-            color: var(--blue);
-            margin-bottom: 15px;
-        }
-
-        .about-box p {
-            color: #b6c2d8;
-        }
-
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 20px;
-        }
-
-        .skills span {
-            padding: 9px 15px;
-            border-radius: 7px;
-            background: #202b46;
-            color: #c4b5fd;
-        }
-
-        /* SERVICES */
-
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 22px;
-        }
-
-        .service-card {
-            background: var(--card);
-            border: 1px solid #25324c;
-            padding: 27px;
-            border-radius: 14px;
-            transition: .3s;
-        }
-
-        .service-card:hover {
-            transform: translateY(-8px);
-            border-color: var(--purple);
-        }
-
-        .service-card .icon {
-            font-size: 35px;
-            margin-bottom: 15px;
-        }
-
-        .service-card h3 {
-            margin-bottom: 12px;
-            color: #fff;
-        }
-
-        .service-card p {
-            color: #aab5cc;
-            font-size: 14px;
-        }
-
-        /* TOOLS */
-
-        .tools {
-            background: #0d1427;
-        }
-
-        .tools-grid {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 18px;
-        }
-
-        .tool {
-            background: var(--card);
-            border: 1px solid #26344f;
-            padding: 18px 25px;
-            border-radius: 10px;
-            color: #c4b5fd;
-            font-weight: bold;
-        }
-
-        /* PROJECTS */
-
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
-        }
-
-        .project-card {
-            background: var(--card);
-            border: 1px solid #25324c;
-            border-radius: 14px;
-            padding: 30px;
-        }
-
-        .project-card h3 {
-            color: var(--blue);
-            margin-bottom: 12px;
-        }
-
-        .project-card p {
-            color: #aab5cc;
-        }
-
-        /* CONTACT */
-
-        .contact-box {
-            max-width: 700px;
-            margin: auto;
-            text-align: center;
-            background: var(--card);
-            padding: 40px;
-            border-radius: 15px;
-            border: 1px solid #25324c;
-        }
-
-        .contact-box p {
-            color: #b6c2d8;
-            margin: 15px 0 25px;
-        }
-
-        .email {
-            color: var(--blue);
-            font-size: 18px;
-            word-break: break-word;
-        }
-
-        footer {
-            text-align: center;
-            padding: 25px;
-            border-top: 1px solid #25324c;
-            color: #8b98b0;
-        }
-
-        /* RESPONSIVE */
-
-        @media(max-width: 768px) {
-
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 70px;
-                left: 0;
-                width: 100%;
-                background: #111a30;
-                flex-direction: column;
-                text-align: center;
-                padding: 25px;
-            }
-
-            .nav-links.active {
-                display: flex;
-            }
-
-            .menu-btn {
-                display: block;
-            }
-
-            .about-content,
-            .services-grid,
-            .projects-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .hero {
-                min-height: 75vh;
-            }
-
-            .hero-content {
-                padding: 60px 0;
-            }
-
-            .section-title {
-                font-size: 29px;
-            }
-
-            .contact-box {
-                padding: 25px;
-            }
-        }
-
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Abrar Ahmed Khan | Digital Marketing Freelancer</title>
+
+<meta name="description" content="Abrar Ahmed Khan - Freelance Digital Marketer specializing in SEO, SMM, PPC, Meta Ads, Google Analytics and Web Development.">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#080d1b;
+    color:white;
+}
+
+:root{
+    --purple:#9565ff;
+    --blue:#38bdf8;
+    --card:#131d34;
+}
+
+.container{
+    width:90%;
+    max-width:1150px;
+    margin:auto;
+}
+
+header{
+    background:#080d1b;
+    position:sticky;
+    top:0;
+    z-index:100;
+    border-bottom:1px solid #26334b;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    font-size:25px;
+    font-weight:bold;
+    color:var(--blue);
+}
+
+.logo span{color:var(--purple);}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.nav-links a:hover{color:var(--blue);}
+
+.menu{
+    display:none;
+    font-size:27px;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    background:radial-gradient(circle at 80% 40%,#32205c,transparent 40%);
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1.2fr .8fr;
+    align-items:center;
+    gap:50px;
+    padding:70px 0;
+}
+
+.tag{
+    color:#c4b5fd;
+    border:1px solid var(--purple);
+    padding:9px 18px;
+    border-radius:30px;
+    display:inline-block;
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-size:55px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.hero h1 span{
+    background:linear-gradient(90deg,#9565ff,#38bdf8);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero p{
+    color:#aab5cc;
+    font-size:17px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 25px;
+    background:linear-gradient(90deg,#9565ff,#2563eb);
+    border-radius:8px;
+    color:white;
+    text-decoration:none;
+    margin:5px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 25px #9565ff66;
+}
+
+.outline{
+    background:transparent;
+    border:1px solid var(--blue);
+}
+
+/* PROFILE IMAGE */
+
+.profile{
+    text-align:center;
+}
+
+.profile img{
+    width:340px;
+    height:400px;
+    object-fit:cover;
+    border-radius:25px;
+    border:3px solid var(--purple);
+    box-shadow:0 0 40px #9565ff66;
+    transition:.4s;
+}
+
+.profile img:hover{
+    transform:scale(1.04);
+}
+
+/* SECTIONS */
+
+section{
+    padding:85px 0;
+}
+
+.heading{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:15px;
+}
+
+.heading span{color:var(--blue);}
+
+.subtitle{
+    text-align:center;
+    color:#aab5cc;
+    margin:0 auto 45px;
+    max-width:650px;
+    line-height:1.7;
+}
+
+/* ABOUT */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.box{
+    background:var(--card);
+    padding:30px;
+    border-radius:15px;
+    border:1px solid #283650;
+}
+
+.box h3{
+    color:var(--blue);
+    margin-bottom:15px;
+}
+
+.box p{
+    color:#b5c1d5;
+    line-height:1.8;
+}
+
+/* SERVICES */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.service{
+    background:var(--card);
+    padding:27px;
+    border-radius:14px;
+    border:1px solid #283650;
+    transition:.3s;
+}
+
+.service:hover{
+    transform:translateY(-8px);
+    border-color:var(--purple);
+}
+
+.service .icon{
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.service h3{
+    margin-bottom:12px;
+}
+
+.service p{
+    color:#aab5cc;
+    line-height:1.7;
+    font-size:14px;
+}
+
+/* SKILLS */
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.skills span{
+    background:var(--card);
+    border:1px solid #35435f;
+    padding:15px 22px;
+    border-radius:9px;
+    color:#c4b5fd;
+    font-weight:bold;
+}
+
+/* PROJECTS */
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.project{
+    background:var(--card);
+    padding:30px;
+    border-radius:15px;
+    border:1px solid #283650;
+}
+
+.project h3{
+    color:var(--blue);
+    margin-bottom:15px;
+}
+
+.project p{
+    color:#aab5cc;
+    line-height:1.7;
+}
+
+.project a{
+    display:inline-block;
+    color:var(--blue);
+    margin-top:15px;
+}
+
+/* CONTACT */
+
+.contact{
+    max-width:700px;
+    margin:auto;
+    background:var(--card);
+    padding:40px;
+    text-align:center;
+    border-radius:15px;
+    border:1px solid #283650;
+}
+
+.contact p{
+    color:#aab5cc;
+    margin:15px 0 25px;
+}
+
+.contact a{
+    color:var(--blue);
+    font-size:18px;
+    word-break:break-word;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    border-top:1px solid #283650;
+    color:#9caac2;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .menu{display:block;}
+
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:70px;
+        left:0;
+        width:100%;
+        background:#131d34;
+        flex-direction:column;
+        padding:25px;
+        text-align:center;
+    }
+
+    .nav-links.active{display:flex;}
+
+    .hero-grid,
+    .about,
+    .services,
+    .projects{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{font-size:39px;}
+
+    .profile img{
+        width:280px;
+        height:330px;
+    }
+
+    .heading{font-size:29px;}
+}
+</style>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-
 <header>
-    <div class="container">
-        <nav>
-            <a href="#home" class="logo">Abrar<span>.</span></a>
+<div class="container">
+<nav>
 
-            <div class="menu-btn" onclick="toggleMenu()">☰</div>
+<a href="#home" class="logo">Abrar<span>.</span></a>
 
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </div>
+<div class="menu" onclick="toggleMenu()">☰</div>
+
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+</div>
 </header>
 
 <!-- HERO SECTION -->
 
 <section class="hero" id="home">
-    <div class="container">
-        <div class="hero-content">
+<div class="container">
 
-            <div class="tag">
-                🚀 Freelance Digital Marketer
-            </div>
+<div class="hero-grid">
 
-            <h1>
-                Hi, I'm Abrar Ahmed Khan
-                <br>
-                <span>Digital Marketing & Web Development</span>
-            </h1>
+<div>
+<div class="tag">🚀 Freelance Digital Marketer</div>
 
-            <p>
-                I help businesses grow online through SEO,
-                Social Media Marketing, Google Ads, Meta Ads
-                and modern web development solutions.
-            </p>
+<h1>
+Hi, I'm <br>
+Abrar Ahmed Khan
+<br>
+<span>Digital Marketer</span>
+</h1>
 
-            <a href="#contact" class="btn">Hire Me</a>
+<p>
+I help businesses grow online with SEO,
+Social Media Marketing, PPC Advertising,
+Google Analytics and Web Development.
+Let's grow your business digitally!
+</p>
 
-            <a href="#services" class="btn btn-outline">
-                My Services
-            </a>
+<a href="#contact" class="btn">Hire Me</a>
+<a href="#services" class="btn outline">My Services</a>
 
-        </div>
-    </div>
+</div>
+
+<div class="profile">
+
+<img
+  src="abrar2.jpeg"
+alt="Professional profile portrait">
+
+</div>
+
+</div>
+</div>
 </section>
 
 <!-- ABOUT -->
 
 <section id="about">
-    <div class="container">
+<div class="container">
 
-        <h2 class="section-title">
-            About <span>Me</span>
-        </h2>
+<h2 class="heading">About <span>Me</span></h2>
 
-        <p class="section-desc">
-            A passionate Digital Marketer and Web Developer
-            focused on helping businesses build their online presence.
-        </p>
+<p class="subtitle">
+Know more about me and my digital marketing journey.
+</p>
 
-        <div class="about-content">
+<div class="about">
 
-            <div class="about-box">
-                <h3>Who Am I?</h3>
+<div class="box">
+<h3>Who Am I?</h3>
+<p>
+My name is Abrar Ahmed Khan. I am passionate
+about Digital Marketing and Web Development.
+My focus is on SEO, social media growth,
+online advertising and website development.
 
-                <p>
-                    My name is Abrar Ahmed Khan. I am interested
-                    in Digital Marketing and Web Development.
-                    I focus on improving website visibility,
-                    growing social media presence and creating
-                    modern websites for businesses.
-                </p>
+My goal is to help businesses improve their
+online presence and connect with their customers.
+</p>
+</div>
 
-                <br>
+<div class="box">
+<h3>My Professional Goals</h3>
+<p>
+I want to build strong digital marketing
+strategies, improve website visibility,
+understand website analytics and create
+modern responsive websites for businesses.
+</p>
+</div>
 
-                <p>
-                    My goal is to help brands connect with
-                    their target audience and grow online.
-                </p>
-            </div>
-
-            <div class="about-box">
-                <h3>My Skills</h3>
-
-                <div class="skills">
-                    <span>SEO</span>
-                    <span>SMM</span>
-                    <span>PPC</span>
-                    <span>Meta Ads</span>
-                    <span>Google Analytics</span>
-                    <span>Google Tag Manager</span>
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>Content Marketing</span>
-                </div>
-            </div>
-
-        </div>
-    </div>
+</div>
+</div>
 </section>
 
 <!-- SERVICES -->
 
 <section id="services">
-    <div class="container">
+<div class="container">
 
-        <h2 class="section-title">
-            My <span>Services</span>
-        </h2>
+<h2 class="heading">My <span>Services</span></h2>
 
-        <p class="section-desc">
-            Digital solutions to help your business grow and
-            reach more customers online.
-        </p>
+<p class="subtitle">
+Digital marketing and web development solutions
+for your business.
+</p>
 
-        <div class="services-grid">
+<div class="services">
 
-            <div class="service-card">
-                <div class="icon">🔍</div>
-                <h3>SEO</h3>
-                <p>
-                    On-page SEO, Off-page SEO, Technical SEO
-                    and keyword research to improve search visibility.
-                </p>
-            </div>
+<div class="service">
+<div class="icon">🔍</div>
+<h3>SEO</h3>
+<p>On-page SEO, Off-page SEO, Technical SEO and Keyword Research.</p>
+</div>
 
-            <div class="service-card">
-                <div class="icon">📱</div>
-                <h3>Social Media Marketing</h3>
-                <p>
-                    Social media strategy, page management
-                    and audience engagement for business growth.
-                </p>
-            </div>
+<div class="service">
+<div class="icon">📱</div>
+<h3>SMM</h3>
+<p>Social Media Marketing, account management and audience engagement.</p>
+</div>
 
-            <div class="service-card">
-                <div class="icon">🎯</div>
-                <h3>PPC Advertising</h3>
-                <p>
-                    Paid advertising campaigns focused on
-                    reaching the right audience and generating leads.
-                </p>
-            </div>
+<div class="service">
+<div class="icon">🎯</div>
+<h3>PPC Advertising</h3>
+<p>Paid advertising campaigns and Google Ads management.</p>
+</div>
 
-            <div class="service-card">
-                <div class="icon">✍️</div>
-                <h3>Content Marketing</h3>
-                <p>
-                    Content planning, blog writing and
-                    engaging content to attract potential customers.
-                </p>
-            </div>
+<div class="service">
+<div class="icon">✍️</div>
+<h3>Content Marketing</h3>
+<p>Content planning, blog writing and digital content strategy.</p>
+</div>
 
-            <div class="service-card">
-                <div class="icon">📊</div>
-                <h3>Google Analytics</h3>
-                <p>
-                    Website traffic analysis, user behavior
-                    tracking and performance reporting.
-                </p>
-            </div>
+<div class="service">
+<div class="icon">📊</div>
+<h3>Google Analytics</h3>
+<p>Website traffic analysis, user behavior and performance tracking.</p>
+</div>
 
-            <div class="service-card">
-                <div class="icon">📢</div>
-                <h3>Meta Ads</h3>
-                <p>
-                    Facebook and Instagram advertising
-                    campaigns for brand awareness and leads.
-                </p>
-            </div>
+<div class="service">
+<div class="icon">📢</div>
+<h3>Meta Ads</h3>
+<p>Facebook and Instagram advertising campaigns.</p>
+</div>
 
-            <div class="service-card">
-                <div class="icon">🏷️</div>
-                <h3>Google Tag Manager</h3>
-                <p>
-                    Website tracking setup, event tracking
-                    and analytics tag management.
-                </p>
-            </div>
+<div class="service">
+<div class="icon">🏷️</div>
+<h3>Google Tag Manager</h3>
+<p>Website tracking setup and event tracking implementation.</p>
+</div>
 
-            <div class="service-card">
-                <div class="icon">💻</div>
-                <h3>Web Development</h3>
-                <p>
-                    Responsive websites using HTML, CSS
-                    and JavaScript.
-                </p>
-            </div>
+<div class="service">
+<div class="icon">💻</div>
+<h3>HTML & CSS</h3>
+<p>Modern and responsive website design and development.</p>
+</div>
 
-            <div class="service-card">
-                <div class="icon">📈</div>
-                <h3>Digital Marketing Strategy</h3>
-                <p>
-                    Online growth strategies to improve
-                    brand visibility and connect with customers.
-                </p>
-            </div>
+<div class="service">
+<div class="icon">⚡</div>
+<h3>JavaScript</h3>
+<p>Interactive website features and dynamic user experiences.</p>
+</div>
 
-        </div>
-    </div>
+</div>
+</div>
 </section>
 
-<!-- TOOLS & SKILLS -->
+<!-- SKILLS -->
 
-<section class="tools" id="skills">
-    <div class="container">
+<section id="skills">
+<div class="container">
 
-        <h2 class="section-title">
-            Tools & <span>Technologies</span>
-        </h2>
+<h2 class="heading">My <span>Skills</span></h2>
 
-        <p class="section-desc">
-            Platforms and technologies I work with.
-        </p>
+<p class="subtitle">
+Tools and technologies I work with.
+</p>
 
-        <div class="tools-grid">
-            <div class="tool">Google Analytics 4</div>
-            <div class="tool">Google Tag Manager</div>
-            <div class="tool">Google Search Console</div>
-            <div class="tool">Google Ads</div>
-            <div class="tool">Meta Ads Manager</div>
-            <div class="tool">HTML5</div>
-            <div class="tool">CSS3</div>
-            <div class="tool">JavaScript</div>
-            <div class="tool">WordPress</div>
-            <div class="tool">SEO Tools</div>
-        </div>
+<div class="skills">
+<span>SEO</span>
+<span>SMM</span>
+<span>PPC</span>
+<span>Google Ads</span>
+<span>Meta Ads</span>
+<span>Google Analytics 4</span>
+<span>Google Tag Manager</span>
+<span>Search Console</span>
+<span>HTML5</span>
+<span>CSS3</span>
+<span>JavaScript</span>
+<span>Content Marketing</span>
+</div>
 
-    </div>
+</div>
 </section>
 
 <!-- PROJECTS -->
 
 <section id="projects">
-    <div class="container">
+<div class="container">
 
-        <h2 class="section-title">
-            My <span>Projects</span>
-        </h2>
+<h2 class="heading">My <span>Projects</span></h2>
 
-        <p class="section-desc">
-            Some projects and practice work in digital marketing
-            and web development.
-        </p>
+<p class="subtitle">
+My website and practical learning projects.
+</p>
 
-        <div class="projects-grid">
+<div class="projects">
 
-            <div class="project-card">
-                <h3>Digital Marketing Portfolio</h3>
-                <p>
-                    A personal portfolio website to showcase
-                    digital marketing skills and services.
-                </p>
-            </div>
+<div class="project">
+<h3>Digital Marketing Portfolio</h3>
+<p>
+My personal website to showcase my digital
+marketing skills and freelancing services.
+</p>
+</div>
 
-            <div class="project-card">
-                <h3>Abrar Blog</h3>
-                <p>
-                    Blogger website project focused on blogging,
-                    SEO learning and website optimization.
-                </p>
-                <br>
-                <a href="https://abrar2026.blogspot.com/"
-                   target="_blank" class="email">
-                    Visit Abrar Blog →
-                </a>
-            </div>
+<div class="project">
+<h3>Abrar Blog</h3>
+<p>
+My blogging project where I practice SEO,
+content creation and website optimization.
+</p>
 
-        </div>
-    </div>
+<a href="https://abrar2026.blogspot.com/"
+target="_blank">Visit Abrar Blog →</a>
+</div>
+
+</div>
+</div>
 </section>
 
 <!-- CONTACT -->
 
 <section id="contact">
-    <div class="container">
+<div class="container">
 
-        <h2 class="section-title">
-            Let's <span>Work Together</span>
-        </h2>
+<h2 class="heading">Contact <span>Me</span></h2>
 
-        <p class="section-desc">
-            Have a project in mind? Let's discuss how
-            I can help grow your business online.
-        </p>
+<p class="subtitle">
+Have a project? Let's work together!
+</p>
 
-        <div class="contact-box">
+<div class="contact">
 
-            <h2>Get In Touch</h2>
+<h2>Let's Grow Your Business</h2>
 
-            <p>
-                Contact me for Freelancing projects,
-                Digital Marketing and Website Development.
-            </p>
+<p>
+For Freelancing, SEO, Digital Marketing
+and Web Development projects, contact me.
+</p>
 
-            <a href="mailto:abrarahmedkhan875@gmail.com"
-               class="email">
-                abrarahmedkhan875@gmail.com
-            </a>
+<a href="mailto:abrarahmedkhan875@gmail.com">
+abrarahmedkhan875@gmail.com
+</a>
 
-            <br><br>
+<br><br>
 
-            <a href="mailto:abrarahmedkhan875@gmail.com"
-               class="btn">
-                Send Me an Email
-            </a>
+<a class="btn"
+href="mailto:abrarahmedkhan875@gmail.com">
+Send Email
+</a>
 
-        </div>
-    </div>
+</div>
+</div>
 </section>
 
-<!-- FOOTER -->
-
 <footer>
-    <p>
-        © <span id="year"></span> Abrar Ahmed Khan.
-        All Rights Reserved.
-    </p>
-    <p>Designed with ❤️ for Digital Growth</p>
+<p>© <span id="year"></span> Abrar Ahmed Khan | All Rights Reserved.</p>
+<p>Digital Marketing Freelancer ❤️</p>
 </footer>
 
 <script>
 
-    function toggleMenu() {
-        document.getElementById("navLinks")
-        .classList.toggle("active");
-    }
+function toggleMenu(){
+document.getElementById("navLinks")
+.classList.toggle("active");
+}
 
-    document.querySelectorAll(".nav-links a")
-    .forEach(link => {
-        link.addEventListener("click", () => {
-            document.getElementById("navLinks")
-            .classList.remove("active");
-        });
-    });
+document.querySelectorAll(".nav-links a").forEach(link=>{
+link.addEventListener("click",()=>{
+document.getElementById("navLinks")
+.classList.remove("active");
+});
+});
 
-    document.getElementById("year").textContent =
-        new Date().getFullYear();
+document.getElementById("year").textContent =
+new Date().getFullYear();
 
 </script>
 
